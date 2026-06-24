@@ -113,7 +113,7 @@ Creates `clean_city` from raw DGCA data with type casting and trimming.
 
 ```
 delhi-airport-security-capacity/
-├── AirportCapacityModel_FINAL.xlsx   # Main deliverable, 12 sheets
+├── AirportCapacityModel_FINAL.xlsx   # Main deliverable, 11 sheets
 ├── queries.sql                        # 11 SQL queries, two sessions
 ├── hourly_distribution.csv            # OpenSky 24-hour flight distribution
 ├── README.md                          # This file
